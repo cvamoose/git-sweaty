@@ -3923,6 +3923,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21147201899",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 13,
+      "name": "Afternoon Tennis",
+      "subtype": "Tennis",
+      "type": "Tennis",
+      "url": "https://www.strava.com/activities/21150358063",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -7035,6 +7044,15 @@
           "distance": 3762.9,
           "elevation_gain": 0.0,
           "moving_time": 6744.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21150358063"
+          ],
+          "count": 1,
+          "distance": 2970.3,
+          "elevation_gain": 0.0,
+          "moving_time": 5491.0
         }
       },
       "Walk": {
@@ -7525,7 +7543,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:17:28.592732+00:00",
+  "generated_at": "2026-11-28T22:03:32.744001+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/5631600",
   "repo": "cvamoose/git-sweaty",
