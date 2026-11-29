@@ -5679,5 +5679,18 @@
     "start_date_local": "2026-11-28T13:53:08Z",
     "type": "Tennis",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 18550.6,
+    "elevation_gain": 188.0,
+    "id": "21159235061",
+    "moving_time": 6652.0,
+    "name": "Morning Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-29T08:01:41Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

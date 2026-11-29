@@ -3932,6 +3932,15 @@
       "type": "Tennis",
       "url": "https://www.strava.com/activities/21150358063",
       "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 8,
+      "name": "Morning Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21159235061",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -6468,6 +6477,15 @@
           "distance": 5014.6,
           "elevation_gain": 71.0,
           "moving_time": 1607.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21159235061"
+          ],
+          "count": 1,
+          "distance": 18550.6,
+          "elevation_gain": 188.0,
+          "moving_time": 6652.0
         }
       },
       "Sail": {
@@ -7543,7 +7561,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T22:03:32.744001+00:00",
+  "generated_at": "2026-11-29T22:04:00.815724+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/5631600",
   "repo": "cvamoose/git-sweaty",
