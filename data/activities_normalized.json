@@ -5731,5 +5731,31 @@
     "start_date_local": "2026-12-03T21:01:55Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 5105.6,
+    "elevation_gain": 38.0,
+    "id": "21231711121",
+    "moving_time": 1785.0,
+    "name": "Morning Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-05T10:49:14Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 4062.1,
+    "elevation_gain": 0.0,
+    "id": "21233285374",
+    "moving_time": 7529.0,
+    "name": "Afternoon Tennis",
+    "raw_activity_type": "Workout",
+    "raw_type": "Tennis",
+    "start_date_local": "2026-12-05T14:36:26Z",
+    "type": "Tennis",
+    "year": 2026
   }
 ]
