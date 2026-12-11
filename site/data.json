@@ -4031,6 +4031,33 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21283298483",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 18,
+      "name": "Evening Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21294161321",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 18,
+      "name": "Evening Football (Soccer)",
+      "subtype": "Soccer",
+      "type": "Soccer",
+      "url": "https://www.strava.com/activities/21294437405",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 21,
+      "name": "Night Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21295492978",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -6622,6 +6649,16 @@
           "distance": 6018.1,
           "elevation_gain": 64.0,
           "moving_time": 2014.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21294161321",
+            "21295492978"
+          ],
+          "count": 2,
+          "distance": 5955.2,
+          "elevation_gain": 92.4,
+          "moving_time": 2356.0
         }
       },
       "Sail": {
@@ -6771,6 +6808,15 @@
           "distance": 2550.4,
           "elevation_gain": 0.0,
           "moving_time": 1823.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21294437405"
+          ],
+          "count": 1,
+          "distance": 1382.6,
+          "elevation_gain": 0.0,
+          "moving_time": 1232.0
         }
       },
       "Tennis": {
@@ -7733,7 +7779,7 @@
       }
     }
   },
-  "generated_at": "2026-12-10T05:33:56.779632+00:00",
+  "generated_at": "2026-12-11T07:30:18.553169+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/5631600",
   "repo": "cvamoose/git-sweaty",
