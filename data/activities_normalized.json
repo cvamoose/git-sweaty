@@ -5887,5 +5887,18 @@
     "start_date_local": "2026-12-12T14:50:42Z",
     "type": "Tennis",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 2992.4,
+    "elevation_gain": 50.0,
+    "id": "21318322707",
+    "moving_time": 2222.0,
+    "name": "Night Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-12T21:33:40Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
