@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:31:28.843318+00:00",
+  "generated_at": "2026-12-17T19:36:36.999040+00:00",
   "years": {
     "2014": {
       "Run": {
@@ -2636,6 +2636,15 @@
           "distance": 7079.2,
           "elevation_gain": 103.0,
           "moving_time": 2643.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21374289210"
+          ],
+          "count": 1,
+          "distance": 793.9,
+          "elevation_gain": 6.0,
+          "moving_time": 376.0
         }
       },
       "Sail": {
@@ -2794,6 +2803,16 @@
           "distance": 1382.6,
           "elevation_gain": 0.0,
           "moving_time": 1232.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21374641484",
+            "21375300726"
+          ],
+          "count": 2,
+          "distance": 3104.6,
+          "elevation_gain": 0.0,
+          "moving_time": 2586.0
         }
       },
       "Tennis": {

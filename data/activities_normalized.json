@@ -5965,5 +5965,44 @@
     "start_date_local": "2026-12-16T22:03:26Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 793.9,
+    "elevation_gain": 6.0,
+    "id": "21374289210",
+    "moving_time": 376.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-17T18:19:47Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 1375.0,
+    "elevation_gain": 0.0,
+    "id": "21374641484",
+    "moving_time": 1267.0,
+    "name": "Evening Football (Soccer)",
+    "raw_activity_type": "Soccer",
+    "raw_type": "Soccer",
+    "start_date_local": "2026-12-17T18:42:19Z",
+    "type": "Soccer",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 1729.6,
+    "elevation_gain": 0.0,
+    "id": "21375300726",
+    "moving_time": 1319.0,
+    "name": "Evening Football (Soccer)",
+    "raw_activity_type": "Soccer",
+    "raw_type": "Soccer",
+    "start_date_local": "2026-12-17T20:35:23Z",
+    "type": "Soccer",
+    "year": 2026
   }
 ]
