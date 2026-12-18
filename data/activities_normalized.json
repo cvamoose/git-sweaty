@@ -6004,5 +6004,18 @@
     "start_date_local": "2026-12-17T20:35:23Z",
     "type": "Soccer",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 6729.4,
+    "elevation_gain": 103.0,
+    "id": "21385880578",
+    "moving_time": 2354.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-18T19:52:10Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
