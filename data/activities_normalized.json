@@ -6017,5 +6017,18 @@
     "start_date_local": "2026-12-18T19:52:10Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 2223.5,
+    "elevation_gain": 0.0,
+    "id": "21394739901",
+    "moving_time": 4483.0,
+    "name": "Afternoon Tennis",
+    "raw_activity_type": "Workout",
+    "raw_type": "Tennis",
+    "start_date_local": "2026-12-19T14:29:55Z",
+    "type": "Tennis",
+    "year": 2026
   }
 ]
