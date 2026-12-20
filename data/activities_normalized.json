@@ -6030,5 +6030,18 @@
     "start_date_local": "2026-12-19T14:29:55Z",
     "type": "Tennis",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 5013.0,
+    "elevation_gain": 25.0,
+    "id": "21406149297",
+    "moving_time": 1708.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-20T18:46:40Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
