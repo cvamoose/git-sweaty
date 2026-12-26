@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:27:24.469414+00:00",
+  "generated_at": "2026-12-26T19:19:18.842797+00:00",
   "years": {
     "2014": {
       "Run": {
@@ -2700,6 +2700,15 @@
           "distance": 6585.3,
           "elevation_gain": 133.6,
           "moving_time": 2199.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21469703426"
+          ],
+          "count": 1,
+          "distance": 5013.0,
+          "elevation_gain": 57.0,
+          "moving_time": 1690.0
         }
       },
       "Sail": {
