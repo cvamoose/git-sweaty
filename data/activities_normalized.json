@@ -6147,5 +6147,31 @@
     "start_date_local": "2026-12-27T14:03:14Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 8520.2,
+    "elevation_gain": 137.0,
+    "id": "21492584730",
+    "moving_time": 5059.0,
+    "name": "Dubbo Zoo",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-28T12:13:51Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 2650.2,
+    "elevation_gain": 35.0,
+    "id": "21494342362",
+    "moving_time": 2150.0,
+    "name": "Evening Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-28T20:38:18Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]

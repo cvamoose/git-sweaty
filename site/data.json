@@ -4256,6 +4256,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21480621017",
       "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 12,
+      "name": "Dubbo Zoo",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21492584730",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-28",
+      "hour": 20,
+      "name": "Evening Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21494342362",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -5877,6 +5895,15 @@
           "distance": 35286.7,
           "elevation_gain": 418.0,
           "moving_time": 8529.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21492584730"
+          ],
+          "count": 1,
+          "distance": 8520.2,
+          "elevation_gain": 137.0,
+          "moving_time": 5059.0
         }
       },
       "Run": {
@@ -8127,6 +8154,15 @@
           "distance": 4003.1,
           "elevation_gain": 53.0,
           "moving_time": 3142.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            "21494342362"
+          ],
+          "count": 1,
+          "distance": 2650.2,
+          "elevation_gain": 35.0,
+          "moving_time": 2150.0
         }
       },
       "Yoga": {
@@ -8151,7 +8187,7 @@
       }
     }
   },
-  "generated_at": "2026-12-27T19:29:57.872388+00:00",
+  "generated_at": "2026-12-29T00:07:11.216981+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/5631600",
   "repo": "cvamoose/git-sweaty",
