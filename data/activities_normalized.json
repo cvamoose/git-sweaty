@@ -6186,5 +6186,18 @@
     "start_date_local": "2026-12-29T21:32:46Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 5085.1,
+    "elevation_gain": 64.0,
+    "id": "21520707259",
+    "moving_time": 1910.0,
+    "name": "Night Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-30T21:25:38Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
