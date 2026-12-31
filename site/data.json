@@ -4292,6 +4292,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21520707259",
       "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 12,
+      "name": "Lunch Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21528852291",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-31",
+      "hour": 17,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21530242398",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -7039,6 +7057,16 @@
           "distance": 5085.1,
           "elevation_gain": 64.0,
           "moving_time": 1910.0
+        },
+        "2026-12-31": {
+          "activity_ids": [
+            "21528852291",
+            "21530242398"
+          ],
+          "count": 2,
+          "distance": 7667.099999999999,
+          "elevation_gain": 96.0,
+          "moving_time": 2213.0
         }
       },
       "Sail": {
@@ -8223,7 +8251,7 @@
       }
     }
   },
-  "generated_at": "2026-12-30T23:37:16.800659+00:00",
+  "generated_at": "2026-12-31T21:15:30.830371+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/5631600",
   "repo": "cvamoose/git-sweaty",
