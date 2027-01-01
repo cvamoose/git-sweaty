@@ -4310,6 +4310,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21530242398",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 11,
+      "name": "Lunch Tennis",
+      "subtype": "Tennis",
+      "type": "Tennis",
+      "url": "https://www.strava.com/activities/21540793518",
+      "year": 2027
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 16,
+      "name": "Afternoon Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21541629409",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -8249,9 +8267,33 @@
           "moving_time": 2074.0
         }
       }
+    },
+    "2027": {
+      "Tennis": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21540793518"
+          ],
+          "count": 1,
+          "distance": 5035.6,
+          "elevation_gain": 9.2,
+          "moving_time": 4689.0
+        }
+      },
+      "Walk": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21541629409"
+          ],
+          "count": 1,
+          "distance": 2001.2,
+          "elevation_gain": 32.0,
+          "moving_time": 1701.0
+        }
+      }
     }
   },
-  "generated_at": "2026-12-31T21:15:30.830371+00:00",
+  "generated_at": "2027-01-01T21:38:19.778291+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/5631600",
   "repo": "cvamoose/git-sweaty",
@@ -8349,6 +8391,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
